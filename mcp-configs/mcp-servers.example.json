@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "documentation-source": {
+      "type": "http",
+      "url": "${DOCUMENTATION_MCP_URL}",
+      "headers": {
+        "Authorization": "Bearer ${DOCUMENTATION_MCP_TOKEN}"
+      }
+    }
+  }
+}
