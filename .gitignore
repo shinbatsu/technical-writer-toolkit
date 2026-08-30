@@ -1,0 +1,12 @@
+# Local MCP credentials and IDE/OS files
+.env
+.env.*
+.mcp.json
+.mcp.json.local
+__pycache__/
+.claude/tmp/
+*.egg-info/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
